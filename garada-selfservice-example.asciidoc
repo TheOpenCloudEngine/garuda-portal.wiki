@@ -32,53 +32,53 @@ image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-se
 
 ==== 1.1.2 로그인할 사용자가 없으면 회원가입 버튼을 클릭한다.
 
-image::02.SignUp.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/02.SignUp.png[width=800]
 
 ==== 1.1.3 회원가입으로 사용할 이메일을 입력한다.
 
-image::03.SendRequestEmail.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/03.SendRequestEmail.png[width=800]
 
 ==== 1.1.4 회원가입요청을 이메일로 성공적으로 보냈다.
 
-image::04.SendSuccess.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/04.SendSuccess.png[width=800]
 
 ==== 1.1.5 회원가입요청을 이메일로 받는다. 회원가입을 시작한다.
 
-image::05.EmailMemberSignUp.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/05.EmailMemberSignUp.png[width=800]
 
 ==== 1.1.6 이름과 비밀번호를 입력한다.
 
-image::06.PortalSignUp01.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/06.PortalSignUp01.png[width=800]
 
 ==== 1.1.7 개인 로고 이미지를 선택하고 회원가입을 완료한다.
 
-image::07.PortalSignUp02.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/07.PortalSignUp02.png[width=800]
 
 === 1.2 OCE DEVELOPER PORTAL 에서 샘플 앱 정보를 설정
 
 ==== 1.2.1 새 앱을 클릭하고 demo 프로젝트를 생성한다.
 
-image::08.CreateProject.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/08.CreateProject.png[width=800]
 
 ==== 1.2.2 코디 상단 메뉴에서 앱 스토어 이미지를 클릭한다.
 
-image::08.GoToAppStore.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/08.GoToAppStore.png[width=800]
 
 ==== 1.2.3 프로젝트 demo로 앱 demo를 등록한다.
 
-image::09.AppRegister.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/09.AppRegister.png[width=800]
 
 ==== 1.2.4 생성한 demo 앱을 공개한다.
 
-image::10.AppPublish.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/10.AppPublish.png[width=800]
 
 ==== 1.2.5 앱을 공개후 메타데이터 관리 버튼을 클릭하여 메타데이터 관리 화면으로 넘어간다..
 
-image::11.MetadataManage.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/11.MetadataManage.png[width=800]
 
 ==== 1.2.6 companyName 텍스트 메타데이터와 companyLogo파일 메타데이터를 생성한다.
 
-image::12.NewMetadata.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/12.NewMetadata.png[width=800]
 
 == 2. OCE DEVELOPER PORTAL 샘플 앱을 설치한다
 
@@ -134,17 +134,17 @@ tenantId.xxx.com // 도메인을 .으로 파싱한 첫번재 텍스트를 도메
 
 demo 앱에 있는 텍스트와 파일 메타데이터를 가져와서 화면에 보여준다.
 
-image::13.ShowMetadata.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/13.ShowMetadata.png[width=800]
 
 === 2.4 샘플 앱에서 셀프 서비스를 통하여 메타데이터를 관리한다
 
-image::14.ChangeTextMetadata.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/14.ChangeTextMetadata.png[width=800]
 
-image::15.ChangeFileMetadata.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/15.ChangeFileMetadata.png[width=800]
 
 === 2.5 셈플앱을 Refresh한다.
 
-image::16.RefreshMetadata.png[width=800]
+image::https://github.com/TheOpenCloudEngine/garuda-portal/blob/master/garuda-selfservice-example/src/main/asciidoc/user-guide/korean/images/16.RefreshMetadata.png[width=800]
 
 
 
